@@ -8,7 +8,7 @@ export class Car {
 
     startEngine() {
         this.isEngineOn = true;
-        console.log(`${this.brand} ${this.model}: Двигатель запущен`);
+        console.log(`${this.brand} ${this.model}: Двигательi запущен`);
     }
 
     getInfo() {
@@ -25,11 +25,4 @@ export class ElectricCar extends Car {
 
     chargeBattery() {
         this.chargeLevel = 100;
-        console.log(`${this.brand} ${this.model}: Батарея заряжена`);
-    }
-
-    startEngine() {
-        super.startEngine();
-        console.log(`${this.brand} ${this.model}: Электромотор работает`);
-    }
-}
+        console.log(`${this.brand} ${this.model}: Батарея
